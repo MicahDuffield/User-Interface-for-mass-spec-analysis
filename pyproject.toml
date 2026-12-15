@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mass-spec-gui"
+version = "0.50.0a1"
+description = "Read-only mass spectrometry GUI: accessible local workflows"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = ["numpy>=1.23", "scipy>=1.9", "matplotlib>=3.10,<3.11", "pyopenms>=3", "pandas", "Pillow"]
+
+[project.optional-dependencies]
+# Compatibility alias: mzXML support is now part of the required dependencies.
+mzxml = []
+
+[project.scripts]
+mass-spec-gui = "app.gui_main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+app = ["THIRD_PARTY_NOTICES.txt"]

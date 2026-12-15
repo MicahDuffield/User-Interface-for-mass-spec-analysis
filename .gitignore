@@ -1,0 +1,73 @@
+# Local Python environments and build/cache files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Private application state and retained verification artifacts
+/.test-runs/
+/config/
+/recovery/
+/logs/
+/outputs/
+/recipes/
+/projects/
+/diagnostics/
+*.log
+
+# Experimental inputs belong outside the repository, regardless of format.
+# These patterns are an additional guard, not a replacement for file review.
+/data/
+/sample_data/*
+!/sample_data/README.md
+*.[mM][zZ][xX][mM][lL]
+*.[mM][zZ][mM][lL]
+*.[cC][sS][vV]
+*.[tT][sS][vV]
+*.[xX][lL][sS]
+*.[xX][lL][sS][xX]
+*.[nN][pP][zZ]
+*.[nN][pP][yY]
+*.[rR][aA][wW]
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Local editor/OS files and credentials
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+*.pem
+*.key
+/.ssh/
+/.aws/
+/.codex/
+/.agents/
+
+# Development-only materials are not part of the runtime distribution.
+/tests/
+/ci/
+/AGENTS.md
+/run_foundation.py
+/docs/*QA*
+/docs/*REPORT*
+/docs/*CHECKPOINT*
+/docs/CODE_DOCUMENTATION.txt
+/docs/DEVELOPMENT_HISTORY.md
+/docs/MANUAL_ACCEPTANCE_CHECKLIST.md
+/GITHUB_SOURCE_MANIFEST.json

@@ -1,0 +1,19 @@
+{
+  "name": "mz-gui",
+  "channels": ["conda-forge", "nodefaults"],
+  "dependencies": [
+    "python=3.10",
+    "tk",
+    "pip",
+    {
+      "pip": [
+        "numpy>=1.23",
+        "scipy>=1.9",
+        "matplotlib>=3.10,<3.11",
+        "pyopenms==3.5.0",
+        "pandas",
+        "Pillow"
+      ]
+    }
+  ]
+}
